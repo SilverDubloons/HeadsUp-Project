@@ -1,0 +1,31 @@
+Tag,Name,Description,Max Quantity 0 = infinite,Base Cost,Cost Scaling Additive,Impact1,Impact2,Category,Image Coordinates
+IncreaseHandSize,Sticky Hand,Increases hand size by 1. Current size is {7 + 0}.,0,500,500,1,0,1,E15
+DecreaseCardsNeededForStraight,Snakes,Decreases number of cards needed to make a straight by 1,4,400,400,1,0,1,B13
+AllowSpecialCardsInStandardDropZones,Finger Monster,Allows you to play special cards in standard card slots,1,700,0,1,0,2,E2
+AllowDiscardingMore,Tanka Truck,Allows you to discard any number of cards at once,1,500,0,256,0,2,E4
+DiscardAcesForMoney,Señor Pail,Whenever you discard two or more aces at onceCOMMA gain 200 Diamonds,1,400,0,1,0,1,D8
+DecreaseCardsNeededForFlush,Plastic Brick,Decreases the number of cards needed to make a flush by 1,4,500,500,1,0,1,D14
+DecreaseCardsNeededForStraightFlush,Domino,Decreases the number of cards needed to make a straight flush by 1,4,800,800,1,0,6,G4
+IncreaseMaxGapInStraights,Ladders,Increases the max gap in a straights and straight flushes by 1,3,400,300,1,0,1,B14
+StraightsCanWrap,Snap Bracelet,Straights and straight flushes can wrap,1,100,0,1,0,2,E14
+UseAllCardsInPlayZone,Cat's Eye,All played cards count as part of your scored hand,1,1000,0,1,0,2,F7
+Hand00Power,Aries,High Card,0,200,0,5,1,0,C1
+Hand01Power,Taurus,One Pair,0,200,0,10,1,0,C2
+Hand02Power,Gemini,Two Pair,0,200,0,15,1,0,C3
+Hand03Power,Cancer,Three of a Kind,0,200,0,10,2,0,C4
+Hand04Power,Leo,Straight,0,200,0,15,2,0,C5
+Hand05Power,Virgo,Flush,0,200,0,15,2,0,C6
+Hand06Power,Libra,Full House,0,200,0,20,2,0,C7
+Hand07Power,Scorpio,Four of a Kind,0,200,0,20,3,0,C8
+Hand08Power,Ophiuchus,Straight Flush,0,200,0,20,3,0,C9
+Hand09Power,Sagitarius,Five of a Kind,0,200,0,20,4,0,C10
+Hand10Power,Capricorn,Triple Double,0,200,0,20,3,0,C11
+Hand11Power,Aquarius,Double Triple,0,200,0,20,4,0,C12
+Hand12Power,Pisces,Stuffed House,0,200,0,20,5,0,C13
+Hand13Power,Cassiopeia,Six of a Kind,0,200,0,25,5,0,C14
+Hand14Power,Ursa Major,Guest House,0,200,0,20,4,0,C15
+Hand15Power,Ursa Minor,Wide House,0,200,0,25,5,0,D1
+Hand16Power,Canis Major,Huge House,0,200,0,25,5,0,D2
+Hand17Power,Pegasus,Seven of a Kind,0,200,0,25,6,0,D3
+IncreaseStandardCardDropZoneCount,Telescope,Increases the number of playable standard cards by 1COMMA unlocking new hand types,2,1200,800,1,0,2,G3
+IncreaseSpecialCardDropZoneCount,Black Queen,Increases the number of playable special cards by 1,6,600,200,1,0,2,B11
